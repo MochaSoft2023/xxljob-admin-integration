@@ -38,10 +38,6 @@ public interface XxlJobLogMapper {
 
     public long save(XxlJobLog xxlJobLog);
 
-    public long findId(XxlJobLog xxlJobLog);
-
-    public long saveAll(XxlJobLog xxlJobLog);
-
     public int updateTriggerInfo(XxlJobLog xxlJobLog);
 
     public int updateHandleInfo(XxlJobLog xxlJobLog);

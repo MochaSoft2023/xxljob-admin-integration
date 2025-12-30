@@ -190,7 +190,7 @@ public class JobGroupRestController {
     private List<String> findRegistryByAppName(final String appnameParam) {
 
         final Map<String, List<String>> appAddressMap = new HashMap<>();
-        final List<XxlJobRegistry> registryList = xxlJobRegistryMapper.findAll(RegistryConfig.DEAD_TIMEOUT, System.currentTimeMillis());
+        final List<XxlJobRegistry> registryList = xxlJobRegistryMapper.findAll(RegistryConfig.DEAD_TIMEOUT, new Date());
 
         if (CollectionTool.isNotEmpty(registryList)) {
             for (XxlJobRegistry registry : registryList) {
